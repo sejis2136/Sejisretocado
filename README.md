@@ -1,0 +1,2 @@
+# Sejisretocado
+Scrip termux
